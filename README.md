@@ -1,10 +1,16 @@
 # atlas-010-adlplug
 
-OPL3 & OPN2 FM chip synthesizer
+**Brass registers** · Play OPL brass, percussion and FM patch banks.
+
+![Atlas 010 Brass registers CLAP editor with Ratio, Index, Feedback and Brass controls](docs/screenshot.png)
+
+[More in FM and chiptune](https://github.com/offlineartisan/gedk-atlas#fm-and-chiptune) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [jpcima/ADLplug](https://github.com/jpcima/ADLplug) (BSL-1.0) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — OPL3 & OPN2 FM chip synthesizer
 
 ## Download (Linux & macOS CLAP)
 
